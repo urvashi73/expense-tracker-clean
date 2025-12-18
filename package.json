@@ -10,6 +10,6 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "next": "^15.3.2"
+    "next": "15.3.8"
   }
 }
